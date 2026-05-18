@@ -1,0 +1,15 @@
+{
+  "name": "multi-team-report-platform",
+  "version": "1.0.0",
+  "description": "Minimal Multi-Team Report Processing Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.0.0",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.11.5"
+  }
+}
